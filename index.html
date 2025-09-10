@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ContrataJá - Serviços Profissionais</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo">Contrata<span>Já</span></div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#porque">Por que escolher</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section class="hero">
+    <h1>Encontre o profissional certo para o seu serviço</h1>
+    <p>Engenheiros, pedreiros, eletricistas, encanadores e muito mais, a um clique de distância.</p>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Digite o serviço que procura..." />
+      <button id="btnBuscar" type="button">Buscar</button>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="cards-container">
+    <div class="cards" id="listaServicos">
+ <!-- Visíveis -->
+      <div class="card" data-servico="engenheiro"><h3>👷‍♂️ Engenheiro</h3><p>Projetos e consultoria técnica.</p></div>
+      <div class="card" data-servico="pedreiro"><h3>🧱 Pedreiro</h3><p>Construção e reformas.</p></div>
+      <div class="card" data-servico="eletricista"><h3>💡 Eletricista</h3><p>Instalações e reparos elétricos.</p></div>
+      <div class="card" data-servico="encanador"><h3>🚰 Encanador</h3><p>Serviços hidráulicos e manutenção.</p></div>
+      <div class="card" data-servico="pintor"><h3>🎨 Pintor</h3><p>Pintura residencial e comercial.</p></div>
+      <div class="card" data-servico="jardineiro"><h3>🌿 Jardineiro</h3><p>Manutenção e paisagismo.</p></div>
+      <!-- Extras -->
+      <div class="card extra" data-servico="marceneiro"><h3>🪚 Marceneiro</h3><p>Móveis sob medida.</p></div>
+      <div class="card extra" data-servico="faxineiro"><h3>🧹 Faxineiro</h3><p>Limpeza geral e pós-obra.</p></div>
+      <div class="card extra" data-servico="baba"><h3>👶 Babá</h3><p>Cuidado infantil.</p></div>
+      <div class="card extra" data-servico="cuidador"><h3>❤️ Cuidador de Idosos</h3><p>Apoio e acompanhamento.</p></div>
+      <div class="card extra" data-servico="motorista"><h3>🚗 Motorista</h3><p>Transporte particular.</p></div>
+      <div class="card extra" data-servico="professor"><h3>📚 Professor Particular</h3><p>Aulas de reforço e idiomas.</p></div>
+      <div class="card extra" data-servico="designer"><h3>🎨 Designer Gráfico</h3><p>Identidade visual e artes.</p></div>
+      <div class="card extra" data-servico="programador"><h3>💻 Programador</h3><p>Sites e sistemas personalizados.</p></div>
+      <div class="card extra" data-servico="fotografo"><h3>📷 Fotógrafo</h3><p>Eventos e ensaios.</p></div>
+    </div>
+
+    <div class="ver-mais-container">
+      <button id="btnVerMais" type="button" aria-expanded="false" aria-controls="listaServicos">Ver mais ➕</button>
+    </div>
+  </section>
+
+  <!-- Profissionais -->
+  <section id="profissionais" class="profissionais" style="display:none;">
+    <h2>Profissionais Disponíveis</h2>
+    <div class="lista-profissionais" id="listaProfissionais"></div>
+  </section>
+
+  <!-- Justificativa -->
+  <section id="porque" class="porque">
+    <h2>Por que escolher o ContrataJá?</h2>
+    <div class="porque-cards">
+      <div class="porque-card">
+        <span class="icon">⚡</span>
+        <h3>Rápido e Fácil</h3>
+        <p>Encontre o profissional ideal em poucos cliques, sem burocracia.</p>
+      </div>
+      <div class="porque-card">
+        <span class="icon">✅</span>
+        <h3>Profissionais Verificados</h3>
+        <p>Prestadores avaliados com foco em qualidade e segurança.</p>
+      </div>
+      <div class="porque-card">
+        <span class="icon">💬</span>
+        <h3>Atendimento Direto</h3>
+        <p>Converse diretamente com o profissional para alinhar os detalhes.</p>
+      </div>
+      <div class="porque-card">
+        <span class="icon">💰</span>
+        <h3>Preço Justo</h3>
+        <p>Negocie valores e escolha a melhor proposta para o seu orçamento.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fale Conosco -->
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <p>Tem dúvidas, sugestões ou quer anunciar seus serviços? Envie uma mensagem!</p>
+    <form id="formContato">
+      <input type="text" name="nome" placeholder="Seu nome" required />
+      <input type="email" name="email" placeholder="Seu e-mail" required />
+      <textarea name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p class="contato-feedback" id="contatoFeedback" aria-live="polite"></p>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 ContrataJá - Todos os direitos reservados - Matheus Krigger</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
